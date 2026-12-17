@@ -1,0 +1,6 @@
+{
+  "name": "Santri313 Guru IPA Virtual",
+  "description": "Guru IPA virtual cerdas dan laboratorium sains interaktif untuk Biologi, Kimia, dan Fisika di Santri313.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
